@@ -27,7 +27,7 @@
             </a>
 
             <a class="carousel-control-next" href="#hero-carousel" role="button" data-bs-slide="next">
-                <span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
+                <span span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
             </a>
 
         </div>
@@ -38,14 +38,14 @@
 
                 <?php $delay = 100 ?>
                 <?php $prodi = get('SELECT * FROM prodi ORDER BY urutan ASC'); ?>
-                <?php foreach($prodi as $row): ?>
-                <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="<?= $delay += 100; ?>">
-                    <div class="featured-item position-relative">
-                        <div class="icon"><i class="<?= $row['icon']; ?> icon"></i></div>
-                        <h4><a href="" class="stretched-link"><?= $row['judul']; ?></a></h4>
-                        <p><?= $row['deskripsi']; ?></p>
+                <?php foreach ($prodi as $row): ?>
+                    <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="<?= $delay += 100; ?>">
+                        <div class="featured-item position-relative">
+                            <div class="icon"><i class="<?= $row['icon']; ?> icon"></i></div>
+                            <h4><a href="" class="stretched-link"><?= $row['judul']; ?></a></h4>
+                            <p><?= $row['deskripsi']; ?></p>
+                        </div>
                     </div>
-                </div>
                 <?php endforeach ?>
 
             </div>
@@ -83,19 +83,19 @@
             <div class="row gy-4">
                 <?php $delay = 100 ?>
                 <?php $fasilitas = get('SELECT * FROM fasilitas ORDER BY urutan ASC'); ?>
-                <?php foreach($fasilitas as $row): ?>
-                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="<?= $delay += 100; ?>">
-                    <div class="service-item  position-relative">
-                        <div class="icon">
-                            <i class="<?= $row['icon']; ?>"></i>
+                <?php foreach ($fasilitas as $row): ?>
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="<?= $delay += 100; ?>">
+                        <div class="service-item  position-relative">
+                            <div class="icon">
+                                <i class="<?= $row['icon']; ?>"></i>
+                            </div>
+                            <a href="#" class="stretched-link">
+                                <h3><?= $row['judul']; ?></h3>
+                            </a>
+                            <p><?= $row['deskripsi']; ?></p>
                         </div>
-                        <a href="#" class="stretched-link">
-                            <h3><?= $row['judul']; ?></h3>
-                        </a>
-                        <p><?= $row['deskripsi']; ?></p>
                     </div>
-                </div>
-                 <?php endforeach ?>
+                <?php endforeach ?>
             </div>
         </div>
 
